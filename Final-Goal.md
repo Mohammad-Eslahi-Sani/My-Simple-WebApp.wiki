@@ -13,6 +13,3 @@ I use wiki to set final goal and step by step tasks.
 7. Must be Good Looking , mean good use of CSS 
 8. Good use of directories
 9. Object-Oriented
-
-Task Number 1:
-Signup using a simple form
