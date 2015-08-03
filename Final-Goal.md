@@ -1,8 +1,4 @@
-Welcome to the My-Simple-WebApp wiki!
-
-I use wiki to set final goal and step by step tasks.
-
-# At the last point this project must include following properties:
+##  At the last point this project must include following properties:
 
 1. some use of web service so i get familiar with them, maybe a simple one will be coded.
 2. a more advanced work on database, specially getting familiar with image storing.
